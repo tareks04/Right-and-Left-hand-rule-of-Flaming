@@ -1,0 +1,6 @@
+{
+  "name": "Electromagnetism 3D Lab",
+  "description": "Interactive 3D physics laboratory for learning Maxwell's Corkscrew Rule, Fleming's Left & Right-Hand Rules, Electric Fields, and Lorentz Force.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
